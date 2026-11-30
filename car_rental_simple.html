@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <title>DriveEasy - Car Rental Management</title>
     <style>
-        /* universal and element selectors */
+        
         * { box-sizing: border-box; }
         body { font-family: Verdana, sans-serif; background-color: #eef2f7; margin: 0; }
         h1, h2, h3 { font-family: Georgia, serif; }
@@ -19,7 +19,7 @@
                   padding: 15px; margin-bottom: 20px; }
         section h2 { color: #12355b; border-bottom: 3px solid #ffb703; }
 
-        /* grid layout */
+        
         .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
         .stat-box { background-color: #12355b; color: white; text-align: center; padding: 10px;
                     border-radius: 8px; }
@@ -198,7 +198,7 @@
             this.available = true;
         }
 
-        // array of objects
+        
         const cars = [
             new Car(1, "Maruti Swift", "Hatchback", 1200, 5),
             new Car(2, "Hyundai i20", "Hatchback", 1400, 5),
@@ -222,7 +222,7 @@
             return null;
         }
 
-        // show fleet using filter() and forEach()
+        
         function showFleet() {
             const search = document.getElementById("searchBox").value.trim().toLowerCase();
             const type = document.getElementById("typeFilter").value;
@@ -273,7 +273,7 @@
             document.getElementById("booking").scrollIntoView();
         }
 
-        // discount using else-if
+        
         function getDiscount(days) {
             if (days >= 7) {
                 return 0.15;
@@ -284,7 +284,7 @@
             }
         }
 
-        // arrow function
+    
         const extrasPerDay = () => {
             let total = 0;
             if (document.getElementById("gps").checked) total += 100;
@@ -326,7 +326,7 @@
             }
             const days = Number(document.getElementById("days").value);
 
-            // object literal
+            
             const booking = {
                 id: nextId,
                 customer: document.getElementById("custName").value.trim().toUpperCase(),
@@ -349,7 +349,7 @@
             return false;
         }
 
-        // loop with continue and break
+        
         function returnCar(bookingId) {
             for (let i = 0; i < bookings.length; i++) {
                 if (bookings[i].id !== bookingId) {
